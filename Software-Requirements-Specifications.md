@@ -31,7 +31,7 @@ GUI requirements: There should be a button to add a new time slot
 		     Weekdays should be displayed properly
 		     There should be a button to toggle the functionality of the app
 		     Time input should be done using clock widget
-![](https://github.com/surajt97/SoundProfile/blob/master/SDC-phases/uc.png)
+![](https://github.com/rnehra01/SoundProfile/blob/master/SDC-phases/uc.png)
 
 
 Input timetable use case:
