@@ -34,7 +34,7 @@ GUI requirements: There should be a button to add a new time slot
 ![](https://github.com/surajt97/SoundProfile/blob/master/SDC-phases/uc.png)
 
 
-	Input timetable use case:
+Input timetable use case:
  User can input current time in the input slot to check whether the audio profile is changing at that moment
 	Show current timetable use case: 
 Check whether the input and displayed timetables match correctly
